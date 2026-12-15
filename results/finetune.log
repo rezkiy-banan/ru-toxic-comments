@@ -1,0 +1,290 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 34441.13it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00,  6.35it/s]Fetching 8 files:  38%|███▊      | 3/8 [00:00<00:01,  4.82it/s]Fetching 8 files: 100%|██████████| 8/8 [00:03<00:00,  2.18it/s]Fetching 8 files: 100%|██████████| 8/8 [00:03<00:00,  2.42it/s]
+rubert_tiny2 seed=0 epoch=1 loss=0.3856 val_macro_f1=0.9037
+rubert_tiny2 seed=0 epoch=2 loss=0.1882 val_macro_f1=0.9085
+rubert_tiny2 seed=0 epoch=3 loss=0.1244 val_macro_f1=0.9031
+rubert_tiny2 seed=0 epoch=4 loss=0.0883 val_macro_f1=0.9010
+rubert_tiny2 seed=0 epoch=5 loss=0.0684 val_macro_f1=0.8998
+rubert_tiny2 seed=0 epoch=6 loss=0.0559 val_macro_f1=0.8991
+{'model': 'rubert_tiny2', 'seed': 0, 'macro_p': 0.9056952074617973, 'macro_r': 0.9135085122131754, 'macro_f1': 0.9093795548141306, 'toxic_f1': 0.8806500761808025, 'accuracy': 0.9184876864377385, 'roc_auc': 0.970277220982565, 'val_macro_f1': 0.908485412055847, 'best_epoch': 2, 'train_minutes': 2.2727232933044434}
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 19227.10it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_tiny2 seed=1 epoch=1 loss=0.3954 val_macro_f1=0.8954
+rubert_tiny2 seed=1 epoch=2 loss=0.1945 val_macro_f1=0.9130
+rubert_tiny2 seed=1 epoch=3 loss=0.1325 val_macro_f1=0.9172
+rubert_tiny2 seed=1 epoch=4 loss=0.0956 val_macro_f1=0.9112
+rubert_tiny2 seed=1 epoch=5 loss=0.0710 val_macro_f1=0.9105
+rubert_tiny2 seed=1 epoch=6 loss=0.0569 val_macro_f1=0.9087
+{'model': 'rubert_tiny2', 'seed': 1, 'macro_p': 0.910597968623337, 'macro_r': 0.9186995845197123, 'macro_f1': 0.9144135156964586, 'toxic_f1': 0.8873096446700508, 'accuracy': 0.922996878251821, 'roc_auc': 0.9699600728306148, 'val_macro_f1': 0.9172055041581777, 'best_epoch': 3, 'train_minutes': 2.193845880031586}
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]Loading weights: 100%|██████████| 55/55 [00:00<00:00, 18651.90it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_tiny2 seed=2 epoch=1 loss=0.3850 val_macro_f1=0.9031
+rubert_tiny2 seed=2 epoch=2 loss=0.1910 val_macro_f1=0.9083
+rubert_tiny2 seed=2 epoch=3 loss=0.1277 val_macro_f1=0.9078
+rubert_tiny2 seed=2 epoch=4 loss=0.0934 val_macro_f1=0.9034
+rubert_tiny2 seed=2 epoch=5 loss=0.0682 val_macro_f1=0.9025
+rubert_tiny2 seed=2 epoch=6 loss=0.0561 val_macro_f1=0.9048
+{'model': 'rubert_tiny2', 'seed': 2, 'macro_p': 0.9004723382182658, 'macro_r': 0.912961202029316, 'macro_f1': 0.9061117391729123, 'toxic_f1': 0.8771929824561403, 'accuracy': 0.9150190773499827, 'roc_auc': 0.9691566668647718, 'val_macro_f1': 0.9083411173162153, 'best_epoch': 2, 'train_minutes': 2.1892874121665953}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 35726.00it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: DeepPavlov/rubert-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_base seed=0 epoch=1 loss=0.3379 val_macro_f1=0.9030
+rubert_base seed=0 epoch=2 loss=0.1689 val_macro_f1=0.9046
+rubert_base seed=0 epoch=3 loss=0.0983 val_macro_f1=0.9003
+rubert_base seed=0 epoch=4 loss=0.0510 val_macro_f1=0.8985
+{'model': 'rubert_base', 'seed': 0, 'macro_p': 0.912635646498218, 'macro_r': 0.9119962504119684, 'macro_f1': 0.912314590660164, 'toxic_f1': 0.8832381940840685, 'accuracy': 0.9219562955254943, 'roc_auc': 0.9733371333481011, 'val_macro_f1': 0.9045858637717775, 'best_epoch': 2, 'train_minutes': 4.62191044886907}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 37968.73it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: DeepPavlov/rubert-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_base seed=1 epoch=1 loss=0.3382 val_macro_f1=0.9041
+rubert_base seed=1 epoch=2 loss=0.1705 val_macro_f1=0.9212
+rubert_base seed=1 epoch=3 loss=0.0915 val_macro_f1=0.9032
+rubert_base seed=1 epoch=4 loss=0.0479 val_macro_f1=0.9024
+{'model': 'rubert_base', 'seed': 1, 'macro_p': 0.8909873430747067, 'macro_r': 0.9105761074521712, 'macro_f1': 0.8991088061633672, 'toxic_f1': 0.8696078431372549, 'accuracy': 0.9077349982656955, 'roc_auc': 0.970467671959673, 'val_macro_f1': 0.9211581064236631, 'best_epoch': 2, 'train_minutes': 4.571994606653849}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 29204.57it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: DeepPavlov/rubert-base-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_base seed=2 epoch=1 loss=0.3399 val_macro_f1=0.8972
+rubert_base seed=2 epoch=2 loss=0.1647 val_macro_f1=0.9119
+rubert_base seed=2 epoch=3 loss=0.0931 val_macro_f1=0.9004
+rubert_base seed=2 epoch=4 loss=0.0499 val_macro_f1=0.9011
+{'model': 'rubert_base', 'seed': 2, 'macro_p': 0.9086016984087724, 'macro_r': 0.9016432812677282, 'macro_f1': 0.9049663663814194, 'toxic_f1': 0.8724973656480506, 'accuracy': 0.9160596600763093, 'roc_auc': 0.9696991144704923, 'val_macro_f1': 0.9119165970623586, 'best_epoch': 2, 'train_minutes': 4.582394667466482}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 30237.16it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: DeepPavlov/rubert-base-cased-conversational
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_conv seed=0 epoch=1 loss=0.2946 val_macro_f1=0.9153
+rubert_conv seed=0 epoch=2 loss=0.1312 val_macro_f1=0.9075
+rubert_conv seed=0 epoch=3 loss=0.0603 val_macro_f1=0.9055
+rubert_conv seed=0 epoch=4 loss=0.0261 val_macro_f1=0.9104
+{'model': 'rubert_conv', 'seed': 0, 'macro_p': 0.9180228915803614, 'macro_r': 0.9246792049144457, 'macro_f1': 0.9211983522897191, 'toxic_f1': 0.8960244648318043, 'accuracy': 0.9292403746097815, 'roc_auc': 0.9765037522894638, 'val_macro_f1': 0.9152800507665074, 'best_epoch': 1, 'train_minutes': 4.471655960877737}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 29934.60it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: DeepPavlov/rubert-base-cased-conversational
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_conv seed=1 epoch=1 loss=0.3117 val_macro_f1=0.9239
+rubert_conv seed=1 epoch=2 loss=0.1355 val_macro_f1=0.9275
+rubert_conv seed=1 epoch=3 loss=0.0615 val_macro_f1=0.9086
+rubert_conv seed=1 epoch=4 loss=0.0326 val_macro_f1=0.9128
+{'model': 'rubert_conv', 'seed': 1, 'macro_p': 0.9075663992667489, 'macro_r': 0.926680425961845, 'macro_f1': 0.9156471812541911, 'toxic_f1': 0.890748031496063, 'accuracy': 0.922996878251821, 'roc_auc': 0.9744025782469865, 'val_macro_f1': 0.927520264681555, 'best_epoch': 2, 'train_minutes': 4.471703060468038}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 33688.51it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: DeepPavlov/rubert-base-cased-conversational
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+rubert_conv seed=2 epoch=1 loss=0.3057 val_macro_f1=0.9059
+rubert_conv seed=2 epoch=2 loss=0.1304 val_macro_f1=0.9204
+rubert_conv seed=2 epoch=3 loss=0.0655 val_macro_f1=0.9196
+rubert_conv seed=2 epoch=4 loss=0.0344 val_macro_f1=0.9200
+{'model': 'rubert_conv', 'seed': 2, 'macro_p': 0.9192841183677543, 'macro_r': 0.9130616953108538, 'macro_f1': 0.9160519165833938, 'toxic_f1': 0.8874868559411146, 'accuracy': 0.9257717655220257, 'roc_auc': 0.973914969716944, 'val_macro_f1': 0.9203534389169985, 'best_epoch': 2, 'train_minutes': 4.477257986863454}
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 25090.87it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: ai-forever/ruRoberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.decoder.weight     | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.decoder.bias       | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+ruroberta_large seed=0 epoch=1 loss=0.2934 val_macro_f1=0.9097
+ruroberta_large seed=0 epoch=2 loss=0.1696 val_macro_f1=0.9286
+ruroberta_large seed=0 epoch=3 loss=0.1004 val_macro_f1=0.9187
+ruroberta_large seed=0 epoch=4 loss=0.0624 val_macro_f1=0.9127
+{'model': 'ruroberta_large', 'seed': 0, 'macro_p': 0.9249638323625979, 'macro_r': 0.927556500456542, 'macro_f1': 0.9262382631889654, 'toxic_f1': 0.90216271884655, 'accuracy': 0.9340964273326396, 'roc_auc': 0.9758729678475527, 'val_macro_f1': 0.9285841033882416, 'best_epoch': 2, 'train_minutes': 12.882590285936992}
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 23920.02it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: ai-forever/ruRoberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.decoder.weight     | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.decoder.bias       | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+ruroberta_large seed=1 epoch=1 loss=0.3004 val_macro_f1=0.9142
+ruroberta_large seed=1 epoch=2 loss=0.1642 val_macro_f1=0.9207
+ruroberta_large seed=1 epoch=3 loss=0.1005 val_macro_f1=0.9234
+ruroberta_large seed=1 epoch=4 loss=0.0573 val_macro_f1=0.9191
+{'model': 'ruroberta_large', 'seed': 1, 'macro_p': 0.9190787896225963, 'macro_r': 0.9249431348500976, 'macro_f1': 0.9218936425438409, 'toxic_f1': 0.8968335035750766, 'accuracy': 0.9299340964273326, 'roc_auc': 0.9745870860730359, 'val_macro_f1': 0.9234262521510542, 'best_epoch': 3, 'train_minutes': 12.74626370271047}
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 33500.01it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: ai-forever/ruRoberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.decoder.weight     | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.decoder.bias       | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+ruroberta_large seed=2 epoch=1 loss=0.3042 val_macro_f1=0.9184
+ruroberta_large seed=2 epoch=2 loss=0.1688 val_macro_f1=0.9226
+ruroberta_large seed=2 epoch=3 loss=0.1075 val_macro_f1=0.9189
+ruroberta_large seed=2 epoch=4 loss=0.0647 val_macro_f1=0.9213
+{'model': 'ruroberta_large', 'seed': 2, 'macro_p': 0.9167657354203818, 'macro_r': 0.9295771718164971, 'macro_f1': 0.9225717981090674, 'toxic_f1': 0.8986960882647944, 'accuracy': 0.9299340964273326, 'roc_auc': 0.9754102124946646, 'val_macro_f1': 0.9226180267112103, 'best_epoch': 2, 'train_minutes': 12.887783944606781}

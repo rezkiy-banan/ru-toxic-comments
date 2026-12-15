@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/*.csv
+results/runs/*.npy
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+!results/finetune.log
+NLP_Course_Template.zip
